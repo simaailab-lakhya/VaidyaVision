@@ -1,0 +1,17 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+python-dotenv==1.0.1
+requests==2.32.3
+google-generativeai==0.8.5
+pillow==11.1.0
+numpy==2.2.1
+opencv-python==4.10.0.84
+onnxruntime==1.20.1
+sqlalchemy==2.0.36
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+email-validator==2.2.0
+torch
+torchvision
+safetensors==0.5.2

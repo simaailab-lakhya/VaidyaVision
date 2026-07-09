@@ -1,0 +1,11 @@
+Examples:
+Chest pain, cough, breathing difficulty:
+Suggest possible X-ray or ECG depending on symptoms.
+Severe headache, seizure, neurological weakness:
+Suggest possible MRI/CT and neurologist consultation.
+Changing mole, bleeding mole, irregular skin lesion:
+Suggest dermatology consultation and skin image evaluation.
+Palpitations, irregular heartbeat:
+Suggest ECG and cardiologist consultation.
+Abdominal pain, fever, eye problem, dental pain, pregnancy, kidney, liver, ENT, mental health, etc.:
+Say outside supported scope and consult doctor.
